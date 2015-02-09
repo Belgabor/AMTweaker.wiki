@@ -1,0 +1,20 @@
+# Recipes
+
+* Add a new or remove a existing recipe for the food processor or jaw crusher
+* output: Resulting item.
+* secondary: Optional secondary item.
+* inputs: List of source items, up to 9. Each must be a stack of one.
+* isFoodRecipe: Determines if the recipe is for the food processor (true) or the jaw crusher (false)
+* secondaryChance (optional): float, 0-1. Determines the chance of secondary output. Defaults to 1.
+
+```
+mods.amt.Processor.addRecipe(output, secondary, inputs, isFoodRecipe);
+mods.amt.Processor.addRecipe(output, secondary, inputs, isFoodRecipe, secondaryChance);
+mods.amt.Processor.removeRecipe(output);
+```
+
+Examples:
+```
+mods.amt.Processor.addRecipe(<minecraft:cobblestone>*5, <minecraft:sand>*5, [<minecraft:stone>], false, 0.5);
+mods.amt.Processor.removeRecipe(<DCsAppleMilk:defeatedcrow.mincedFoods:8>);
+```
