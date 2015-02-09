@@ -1,14 +1,15 @@
 # Recipes
 
 * Add a new or remove a existing recipe for the evaporator
-* _Note:_ Removal uses the input item, this is not a typo.
+* **Note:** Removal uses the input item, this is not a typo.
 * output: Resulting item.
 * secondary: Fluid output, remember to set stack size (in mB).
 * input: Source item.
 * returnContainer (optional): true/false. Determines whether the recipe should return a container if applicable. Defaults to true.
 
 ```
-mods.amt.Evaporator.addRecipe(output, input, cookingTime, isOvenRecipe);
+mods.amt.Evaporator.addRecipe(output, secondary, input);
+mods.amt.Evaporator.addRecipe(output, secondary, input, returnContainer);
 mods.amt.Evaporator.removeRecipe(input);
 ```
 
