@@ -1,6 +1,7 @@
 # Loot
 
 * Add items to the slag loot tables
+* Action is not undoable, so /mt reload will not remove a scripted heat source and you will get a warning about stuck edits
 * item: The item to add
 * tier: Rarity tier.
   * Tier 1: 55%
