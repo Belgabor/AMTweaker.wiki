@@ -2,4 +2,16 @@
 /minetweaker amt charge
 ```
 
-Lists all battery and ice maker charge items to chat and the minetweker log.
+Lists all battery and ice maker charge items to chat and the minetweaker log.
+
+```
+/minetweaker amt heat
+```
+
+List registered heat sources for the clay pan and iron plate. (`v0.2`)
+
+```
+/minetweaker amt slag
+```
+
+List slag loot by tier. (`v0.2`)
