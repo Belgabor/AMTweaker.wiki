@@ -21,7 +21,7 @@ mods.amt.Plate.removeRecipe(<DCsAppleMilk:defeatedcrow.foodPlate:2>);
 
 * You can register blocks as a heat source
 * Action is not undoable, so /mt reload will not remove a scripted heat source and you will get a warning about stuck edits
-* block: The block to register
+* block: The block to register. The any metadata specifier is supported.
 
 ```
 mods.amt.Plate.registerHeatSource(block);
