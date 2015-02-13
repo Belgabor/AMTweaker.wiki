@@ -3,7 +3,7 @@
 * Add a new or remove a existing recipe for the food processor or jaw crusher
 * output: Resulting item.
 * secondary: Optional secondary item.
-* inputs: List of source items, up to 9. Each must be a stack of one.
+* inputs: List of source items, up to 9. Each must be a stack of one. The items support both oredictionary entries and the any metadata/damage specifier.
 * isFoodRecipe: Determines if the recipe is for the food processor (true) or the jaw crusher (false)
 * secondaryChance (optional): float, 0-1. Determines the chance of secondary output. Defaults to 1.
 
