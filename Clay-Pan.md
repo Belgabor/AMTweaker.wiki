@@ -2,7 +2,7 @@
 
 * Add a new or remove a existing recipe for the clay pan
 * output: Resulting item when using a Minecraft wooden bowl, only supports a stack of one.
-* jbowl_output (optional): Resulting item when using a Bamboo Mod bamboo bowl, only supports a stack of one.
+* jbowl_output (optional): Resulting item when using a Bamboo Mod bamboo bowl (v0.3a+, see below), only supports a stack of one.
 * input: Source item, only supports a stack of one.
 * texture: Texture to use for the pan contents. Currently only supports original textures (see assets/defeatedcrow/textures/blocks/contents_<*>.png, examples: "rice", "orange"). Uses rice if set to null.
 * description: Text to describe the contents, shows up in the tooltip when a full pan is picked up.
@@ -32,4 +32,20 @@ mods.amt.Pan.registerHeatSource(block);
 Example:
 ```
 mods.amt.Pan.registerHeatSource(<minecraft:sandstone>);
+```
+
+
+# Bamboo bowl (v0.3a)
+
+* You can add an item that is treated like a bamboo bowl for the pan.
+* _Caveat_: You can only add, but not remove items. Adding an item will "stick", so you have to restart MineCraft to "unregister" one you added.
+* _Caveat_: The item used is not remembered, so if there are multiple ones, the first one registered will be returned to the player when they eat the food item. If Bamboo Mod is installed, the first item will be the Bamboo Mod bamboo bowl.
+
+```
+mods.amt.BambooBasket.add(item);
+```
+
+Example:
+```
+mods.amt.BambooBasket.add(<minecraft:stick>);
 ```
