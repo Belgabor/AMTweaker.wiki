@@ -35,7 +35,26 @@ mods.amt.Pan.registerHeatSource(<minecraft:sandstone>);
 ```
 
 
-# Bamboo bowl (v0.3a)
+# Chocolate Fondue recipes (`v0.4a`)
+
+* Allows you to add and remove chocolate fondue recipes
+* Input item supports ore dictionary entries (both for add and remove)
+* output: Resulting item
+* input: Input item, note that removal is keyed to this!
+
+```
+mods.amt.Pan.addChocolateRecipe(output, input);
+mods.amt.Pan.removeChocolateRecipe(input);
+```
+
+Example:
+```
+mods.amt.Pan.addChocolateRecipe(<DCsAppleMilk:defeatedcrow.chopsticks>, <ore:stickWood>);
+mods.amt.Pan.removeChocolateRecipe(<ore:cropRice>);
+```
+
+
+# Bamboo bowl (`v0.3a`)
 
 * You can add an item that is treated like a bamboo bowl for the pan.
 * _Caveat_: You can only add, but not remove items. Adding an item will "stick", so you have to restart MineCraft to "unregister" one you added.
