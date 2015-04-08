@@ -5,6 +5,12 @@
 Lists all battery and ice maker charge items to chat and the minetweaker log.
 
 ```
+/minetweaker amt choco
+```
+
+Lists all chocolate fondue recipes to chat and the minetweaker log. (`v0.4`)
+
+```
 /minetweaker amt heat
 ```
 
