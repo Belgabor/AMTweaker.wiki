@@ -1,4 +1,4 @@
-# Recipes
+# Recipes (`v0.5`)
 
 * Add a new or remove a existing brewing recipe for the barrel
 * output: Resulting fluid.
