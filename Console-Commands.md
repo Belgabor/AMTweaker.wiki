@@ -17,6 +17,12 @@ Lists all chocolate fondue recipes to chat and the minetweaker log. (`v0.4`)
 List registered heat sources for the clay pan and iron plate. (`v0.2`)
 
 ```
+/minetweaker amt recipes
+```
+
+List all AMT specific recipes to the minetweaker log (similar to /minetweaker recipes). (`v0.5`)
+
+```
 /minetweaker amt slag
 ```
 
