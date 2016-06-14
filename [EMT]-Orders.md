@@ -1,0 +1,3 @@
+In contrast to everything else, orders for the EMT Transaction Box are added via a JSON config file called `emt.json` in the AMTweaker configuration folder (should be created automatically if you start the game with AMTwaker and EMT installed). The syntax should be pretty self-explanatory, dump the vanilla orders with `/mt emt dumporders` and use the file for reference.
+
+If you have an editor that understands JSONSchema, I've provided a [schema](https://raw.githubusercontent.com/Belgabor/AMTweaker/master/schemata/EMTOrders.json).
