@@ -35,12 +35,31 @@ mods.amt.Pan.registerHeatSource(<minecraft:sandstone>);
 ```
 
 
-# Chocolate Fondue recipes (`v0.4a`)
+# Fondue recipes (`v1.0`)
 
-* Allows you to add and remove chocolate fondue recipes
+* Allows you to add and remove fondue recipes and source transitions
+* Use the `/mt amt soup` to list available soups/source types
 * Input item supports ore dictionary entries (both for add and remove)
 * output: Resulting item
+* source: integer defining the source type
 * input: Input item, note that removal is keyed to this!
+
+```
+mods.amt.Pan.addFondueRecipe(output, input, source);
+mods.amt.Pan.removeFondueRecipe(input, source);
+mods.amt.Pan.addFondueSource(input, source_before, source_after);
+mods.amt.Pan.removeFondueSource(input, source_before);
+```
+
+Example:
+```
+mods.amt.Pan.addFondueRecipe(<minecraft:dirt>, <ore:ingotIron>, 3);
+mods.amt.Pan.removeFondueRecipe(<ore:cropCassis>, 2);
+mods.amt.Pan.addFondueSource(<minecraft:obsidian>, 0, 7);
+mods.amt.Pan.removeFondueSource(<ore:bucketWater>, 0);
+```
+
+* As of `v1.0` the chocolate specific syntax (`v0.4a`) is deprecated:
 
 ```
 mods.amt.Pan.addChocolateRecipe(output, input);
