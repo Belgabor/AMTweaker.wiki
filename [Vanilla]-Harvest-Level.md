@@ -8,7 +8,7 @@
 
 Caveats:
 * Not guaranteed to work, especially for modded tools and blocks
-* Vanilla basic tools (pickaxe, axe, shovel) and modded tools based on those are hardcoded to their tool type. You can change the level, but not change the type or add a type. Use `/mt handextra` to detect if this is the case.
+* Vanilla basic tools (pickaxe, axe, shovel) are hardcoded to their tool type. You can change the level, but not change the type or add a type. This can also apply to modded tools based on those, use `/mt handextra` to detect if this is the case.
 * You cannot change if a block is harvestable with an empty hand or not.
 
 ```
