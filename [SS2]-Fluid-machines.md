@@ -20,4 +20,5 @@ mods.ss2.FluidFurnace.add(<liquid:water>*1000, null, <ore:plankWood>);
 mods.ss2.FluidFurnace.add(<liquid:water>*100, <minecraft:dirt:1>, <minecraft:dirt>);
 mods.ss2.Extractor.add(<liquid:lava>*10, null, <minecraft:obsidian>);
 mods.ss2.FluidFurnace.remove(<liquid:sap>);
-mods.ss2.FluidFurnace.remove(<liquid:gold>*1000, null, <minecraft:gold_ingot>);```
+mods.ss2.FluidFurnace.remove(<liquid:gold>*1000, null, <minecraft:gold_ingot>);
+```
