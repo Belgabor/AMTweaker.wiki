@@ -2,7 +2,7 @@
 
 General note: Changing or removing prices is something _NOT_ directly supported by the API, so there may be subtle issues with it. So far it seems to work ok, so this is just warning. Especially manipulation shop prices is tricky, so it is currently only supported for shops I'm pretty sure it won't cause issues with.
 
-It is *always* preferable to manipulate shop prices via a method provided by the mod implementing the shop if such is available.
+It is **always** preferable to manipulate shop prices via a method provided by the mod implementing the shop if such is available.
 
 The command can affect both shop prices and player prices (the price that shows up in the tooltip and is used for e.g. the SS2 shipping box or Showcaseaddon2 showcase).
 
