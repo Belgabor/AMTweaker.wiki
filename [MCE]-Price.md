@@ -11,7 +11,7 @@ The command can affect both shop prices and player prices (the price that shows 
 * price: The new MP price for the item. 
 * shop: Name of the shop. Use `/mt mce shop` to list available ones.
 
-Caveats: Prices set on ore dictionary tags are preserved as such and work alongside prices set for specific items, but have a _lower priority_. So if you want to change a price, always make sure first (with the `/mt mce price` commands) what the price is set for. Otherwise the change will not have the desired effect.
+Caveats: Prices set on ore dictionary tags are preserved as such and work alongside prices set for specific items, but have a _lower priority_. So if you want to change a price, always make sure first (with the `/mt mce price` command) what the price is set for. Otherwise the change will not have the desired effect.
 
 ```
 mods.mce.Price.set(item, price);
